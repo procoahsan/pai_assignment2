@@ -62,8 +62,7 @@ For every run I logged:
 
 In total there are 27 runs: 3 variants × (4 ML models × 2 feature types + BERT). The best run, **Variant III BERT (83.4%)**, is registered in the **MLflow Model Registry** as `airline-sentiment-best-model` (version 1).
 
-![MLflow runs](<img width="1913" height="1079" alt="image" src="https://github.com/user-attachments/assets/c07286e1-2b04-4ac7-bd51-0cf3d385aff5" />
-)
+![MLflow runs](<img width="1905" height="1029" alt="Screenshot 2026-12-04 233404" src="https://github.com/user-attachments/assets/e54fccc5-fe57-4a67-94ee-45159370339e" />)
 
 ## Results
 
